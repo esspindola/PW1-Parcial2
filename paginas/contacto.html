@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vinoteca | Contacto</title>
+    <link rel="stylesheet" href="contacto.css" />
+  </head>
+  <body>
+    <div>
+      <img src="../imagenes/header.jpg" id="header-img" />
+      <div class="navbar">
+        <ul>
+          <li><a href="#">Testimonios</a></li>
+          <li><a href="#">Soporte</a></li>
+          <li><a href="#">Soluciones</a></li>
+          <li><a href="#">Nosotros</a></li>
+          <li><a href="#">Bodegas</a></li>
+          <li><a href="#">Productos</a></li>
+          <li><a href="#">Eventos</a></li>
+          <li><a href="#">Chat</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">Noticias</a></li>
+          <li><a href="#">Servicios</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="background">
+      <div class="main-content">
+        <div class="side-sections">
+          <div class="eventos-section">
+            <h2>
+              <img src="../imagenes/eventos-icon.gif" alt="Eventos" /> Eventos
+            </h2>
+            <div class="evento-item">
+              <h3 class="evento-fecha">MAYO 2011</h3>
+              <p class="evento-texto">
+                Se celebra en la Provincia de Mendoza, el primer fin de semana
+                de marzo (casi sin interrupciones desde 1936) y se trata del
+                homenaje que el hombre le dedica a su industria principal: la
+                vitivinícola.
+              </p>
+            </div>
+          </div>
+          <div class="glosario-section">
+            <h2>
+              <img src="../imagenes/glosario-icon.gif" alt="Glosario" />
+              Glosario
+            </h2>
+            <div class="glosario-item">
+              <h3 class="glosario-titulo">Enólogo:</h3>
+              <p class="glosario-texto">
+                Experto responsable de dirigir y asesorar en el proceso de
+                elaboración del vino y su almacenaje, análisis, conservación,
+                embotellados. Estudia asimismo el proceso de l cultivo de la
+                vid, asi como los suelos aptos para determinados cepajes y otros
+                temas vinculados.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contacto-section">
+          <h2>Contactenos</h2>
+          <div class="contacto-info">
+            <p>Alvear 2701</p>
+            <p>Teléfono: 4256598</p>
+            <p>Fax: 420532</p>
+            <p>Horario de atencion: 8:30 a 17 h.</p>
+            <p>Email: contacto@vinos.com.ar</p>
+          </div>
+
+          <form class="contacto-form">
+            <p class="campos-obligatorios">* Campos obligatorios</p>
+
+            <div class="form-group">
+              <label for="destinatario">Destinatario:</label>
+              <select id="destinatario" name="destinatario">
+                <option value="Sr.">Sr.</option>
+                <option value="Sra.">Sra.</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="apellido-nombre">Apellido y nombre: *</label>
+              <input
+                type="text"
+                id="apellido-nombre"
+                name="apellido-nombre"
+                placeholder=" "
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="razon-social">Razon social:</label>
+              <input type="text" id="razon-social" name="razon-social" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email: *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder=" "
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="telefono">Teléfono: *</label>
+              <input
+                type="tel"
+                id="telefono"
+                name="telefono"
+                pattern="[0-9]+"
+                inputmode="numeric"
+                placeholder=" "
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="celular">Celular:</label>
+              <input
+                type="tel"
+                id="celular"
+                name="celular"
+                pattern="[0-9\-]+"
+                inputmode="numeric"
+                placeholder=" "
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="via-contacto">Via de contacto:</label>
+              <select id="via-contacto" name="via-contacto">
+                <option value="email">Email</option>
+                <option value="telefono">Teléfono</option>
+                <option value="celular">Celular</option>
+                <option value="correo">Correo Postal</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="comentarios">Comentarios:</label>
+              <textarea id="comentarios" name="comentarios" rows="6"></textarea>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit">Enviar</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="footer-links">
+        Testimonios | Soporte | Soluciones | Nosotros | Chat | Productos |
+        Noticias | Contacto
+      </div>
+    </div>
+  </body>
+</html>
